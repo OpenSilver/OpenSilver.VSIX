@@ -4,6 +4,7 @@
     <TargetFramework>$ext_targetframework$</TargetFramework>
     <EnableDefaultItems>false</EnableDefaultItems>
     <DefineSilverlight>true</DefineSilverlight>
+    <OpenSilverDialect>$ext_opensilverdialect$</OpenSilverDialect>
     <LinkedOpenRiaServerProject>..\$ext_safeprojectname$.Web\$ext_safeprojectname$.Web.vbproj</LinkedOpenRiaServerProject>
   </PropertyGroup>
 

@@ -47,6 +47,8 @@ namespace OpenSilver.TemplateWizards.Wizards
             var sharedDataStore = GlobalWizardDataStore.GetSharedData(replacementsDictionary["$destinationdirectory$"]);
             var mhp = (MauiHybridPlatform)sharedDataStore[WizardKeys.MauiTargets];
             var netTarget = (DotNetVersion)sharedDataStore[WizardKeys.NetTarget];
+            var dialect = (string)sharedDataStore[WizardKeys.Dialect];
+            replacementsDictionary.Add("$opensilverdialect$", dialect);
 
             replacementsDictionary.Add("$mauiplatformsbasic$", GetMauiPlatformsBasic(netTarget, mhp));
             replacementsDictionary.Add("$windowsTarget$", GetWindowsTarget(netTarget, mhp));

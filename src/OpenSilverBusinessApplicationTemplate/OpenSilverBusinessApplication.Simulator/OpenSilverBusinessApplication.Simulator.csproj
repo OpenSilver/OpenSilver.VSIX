@@ -3,6 +3,7 @@
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>$ext_targetframework$-windows</TargetFramework>
+    <OpenSilverDialect>$ext_opensilverdialect$</OpenSilverDialect>
   </PropertyGroup>
 
   <ItemGroup>

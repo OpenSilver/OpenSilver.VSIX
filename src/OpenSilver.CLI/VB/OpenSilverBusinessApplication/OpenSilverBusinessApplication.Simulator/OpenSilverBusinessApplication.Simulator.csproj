@@ -3,6 +3,7 @@
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0-windows</TargetFramework>
+    <OpenSilverDialect>$OpenSilverDialect$</OpenSilverDialect>
   </PropertyGroup>
 
   <ItemGroup>

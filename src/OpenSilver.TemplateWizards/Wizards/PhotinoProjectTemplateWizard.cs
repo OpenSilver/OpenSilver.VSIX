@@ -42,6 +42,8 @@ namespace OpenSilver.TemplateWizards.Wizards
 
             var sharedDataStore = GlobalWizardDataStore.GetSharedData(replacementsDictionary["$destinationdirectory$"]);
             var netTarget = (DotNetVersion)sharedDataStore[WizardKeys.NetTarget];
+            var dialect = (string)sharedDataStore[WizardKeys.Dialect];
+            replacementsDictionary.Add("$opensilverdialect$", dialect);
 
             replacementsDictionary.Add("$targetframework$", WizardUtilities.GetNetTarget(netTarget));
         }

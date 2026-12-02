@@ -302,6 +302,25 @@
       "type": "computed",
       "value": "(templateKind == \"wpf\")"
     },
+    "openSilverDialect": {
+      "type": "generated",
+      "generator": "switch",
+      "datatype": "string",
+      "replaces": "$OpenSilverDialect$",
+      "parameters": {
+        "evaluator": "C++",
+        "cases": [
+          {
+            "condition": "(isWpf)",
+            "value": "Wpf"
+          },
+          {
+            "condition": "(!isWpf)",
+            "value": "Silverlight"
+          }
+        ]
+      }
+    },
     "mainViewName": {
       "type": "generated",
       "generator": "switch",

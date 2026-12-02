@@ -4,6 +4,7 @@
     <TargetFramework>$ext_targetframework$</TargetFramework>
     <EnableDefaultItems>false</EnableDefaultItems>
     <DefineSilverlight>true</DefineSilverlight>
+    <OpenSilverDialect>$ext_opensilverdialect$</OpenSilverDialect>
   </PropertyGroup>
 
   <ItemGroup>

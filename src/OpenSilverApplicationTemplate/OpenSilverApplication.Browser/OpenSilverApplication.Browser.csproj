@@ -3,6 +3,7 @@
   <PropertyGroup>
     <TargetFramework>$ext_targetframework$-browser</TargetFramework>
     <OpenSilverType>7</OpenSilverType>
+    <OpenSilverDialect>$ext_opensilverdialect$</OpenSilverDialect>
     <PublishTrimmed>true</PublishTrimmed>
     <WasmEnableSIMD>false</WasmEnableSIMD>
     <!-- Uncomment to enable AOT compilation when publishing -->

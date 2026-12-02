@@ -8,5 +8,6 @@ namespace OpenSilver.TemplateWizards.Shared
     {
         public const string MauiTargets = "MauiTargets";
         public const string NetTarget = "NetTarget";
+        public const string Dialect = "Dialect";
     }
 }

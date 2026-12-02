@@ -91,6 +91,7 @@ namespace OpenSilver.TemplateWizards.Wizards
         private MauiHybridPlatform _mauiHybridPlatform;
         private bool _isPhotinoSelected;
         private DotNetVersion _dotNetVersion;
+        private string _opensilverDialect;
 
         private static string GetVsixFullPath(string filename)
         {
@@ -233,6 +234,7 @@ namespace OpenSilver.TemplateWizards.Wizards
                 var sharedDataStore = GlobalWizardDataStore.GetSharedData(mauiHybridDestinationDirectory);
                 sharedDataStore[WizardKeys.MauiTargets] = _mauiHybridPlatform;
                 sharedDataStore[WizardKeys.NetTarget] = _dotNetVersion;
+                sharedDataStore[WizardKeys.Dialect] = _opensilverDialect;
 
                 var prjTemplate = solution.GetProjectTemplate(templateName, "CSharp");
                 solution.AddFromTemplate(prjTemplate, mauiHybridDestinationDirectory, mauiHybridProjectName);
@@ -260,6 +262,7 @@ namespace OpenSilver.TemplateWizards.Wizards
 
                 var sharedDataStore = GlobalWizardDataStore.GetSharedData(photinoDestinationDirectory);
                 sharedDataStore[WizardKeys.NetTarget] = _dotNetVersion;
+                sharedDataStore[WizardKeys.Dialect] = _opensilverDialect;
 
                 var prjTemplate = solution.GetProjectTemplate(templateName, "CSharp");
                 solution.AddFromTemplate(prjTemplate, photinoDestinationDirectory, photinoProjectName);
@@ -345,6 +348,8 @@ namespace OpenSilver.TemplateWizards.Wizards
             replacementsDictionary.Add("$templatekind$", window.SelectedTemplateKind.ToString());
             replacementsDictionary.Add("$mainviewname$", isWpf ? "MainWindow" : "MainPage");
             replacementsDictionary.Add("$startupuri$", isWpf ? $"{Environment.NewLine}             StartupUri=\"MainWindow.xaml\"" : "");
+            _opensilverDialect = isWpf ? "Wpf" : "Silverlight";
+            replacementsDictionary.Add("$opensilverdialect$", _opensilverDialect);
         }
 
         private bool IsClassic(ThemeOptions theme)
