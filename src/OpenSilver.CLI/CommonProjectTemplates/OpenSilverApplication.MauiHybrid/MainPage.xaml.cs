@@ -1,5 +1,4 @@
-﻿using Microsoft.Maui.Controls.PlatformConfiguration;
-using Microsoft.Maui.Controls.PlatformConfiguration.iOSSpecific;
+﻿using Microsoft.Maui;
 
 namespace OpenSilverApplication.MauiHybrid;
 
@@ -10,6 +9,6 @@ public partial class MainPage : ContentPage
         InitializeComponent();
 
         // Prevents content from overlapping the status bar on iOS
-        On<iOS>().SetUseSafeArea(true);
+        SafeAreaEdges = SafeAreaEdges.All;
     }
 }
