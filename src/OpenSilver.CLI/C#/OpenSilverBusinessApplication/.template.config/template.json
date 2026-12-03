@@ -155,7 +155,7 @@
       "generator": "constant",
       "replaces": "$OpenSilverPackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-26-113522-38977eab"
+        "value": "3.4.1"
       }
     },
     "openSilverSimulatorPackageVersion": {
@@ -163,7 +163,7 @@
       "generator": "constant",
       "replaces": "$OpenSilverSimulatorPackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-26-113522-38977eab"
+        "value": "3.4.1"
       }
     },
     "openSilverWebAssemblyPackageVersion": {
@@ -171,7 +171,7 @@
       "generator": "constant",
       "replaces": "$OpenSilverWebAssemblyPackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-26-113522-38977eab"
+        "value": "3.4.1"
       }
     },
     "openSilverOpenRiaPackageVersion": {
@@ -179,7 +179,7 @@
       "generator": "constant",
       "replaces": "$OpenSilverOpenRiaPackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-24-183109-fd3c1ae"
+        "value": "3.4.0"
       }
     },
     "webAssemblyPackageVersion": {

@@ -190,7 +190,7 @@
       "generator": "constant",
       "replaces": "$OpenSilverPackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-26-113522-38977eab"
+        "value": "3.4.1"
       }
     },
     "openSilverSimulatorPackageVersion": {
@@ -198,7 +198,7 @@
       "generator": "constant",
       "replaces": "$OpenSilverSimulatorPackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-26-113522-38977eab"
+        "value": "3.4.1"
       }
     },
     "openSilverWebAssemblyPackageVersion": {
@@ -206,7 +206,7 @@
       "generator": "constant",
       "replaces": "$OpenSilverWebAssemblyPackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-26-113522-38977eab"
+        "value": "3.4.1"
       }
     },
     "modernThemePackageVersion": {
@@ -214,7 +214,7 @@
       "generator": "constant",
       "replaces": "$ModernThemePackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-18-093018-cf37a7c9"
+        "value": "3.4.0"
       }
     },
     "wpfThemePackageVersion": {
@@ -222,7 +222,7 @@
       "generator": "constant",
       "replaces": "$WpfThemePackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-26-134030-d24118e6"
+        "value": "3.4.0"
       }
     },
     "openSilverMauiHybridPackageVersion": {
@@ -230,7 +230,7 @@
       "generator": "constant",
       "replaces": "$OpenSilverMauiHybridPackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-26-113522-38977eab"
+        "value": "3.4.1"
       }
     },
     "openSilverPhotinoPackageVersion": {
@@ -238,7 +238,7 @@
       "generator": "constant",
       "replaces": "$OpenSilverPhotinoPackageVersion$",
       "parameters": {
-        "value": "3.4.0-preview-2026-11-26-113522-38977eab"
+        "value": "3.4.1"
       }
     },
     "webAssemblyPackageVersion": {
