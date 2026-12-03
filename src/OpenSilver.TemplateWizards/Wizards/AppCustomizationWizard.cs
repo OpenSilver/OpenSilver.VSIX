@@ -7,6 +7,7 @@ using OpenSilver.TemplateWizards.Shared;
 using OpenSilver.TemplateWizards.Utils;
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
 using System.Reflection;
 using System.Windows;
@@ -342,6 +343,11 @@ namespace OpenSilver.TemplateWizards.Wizards
             replacementsDictionary.Add("$loadingindicatorcss$", GetLoadingIndicatorCss(window.SelectedTheme));
             replacementsDictionary.Add("$loadingindicatorjs$", GetLoadingIndicatorJs(window.SelectedTheme));
             replacementsDictionary.Add("$loadingindicatorhtml$", GetLoadingIndicatorHtml(window.SelectedTheme));
+
+            var portNumberGenerator = new PortNumberGenerator();
+
+            replacementsDictionary.Add("$httpport$", portNumberGenerator.AllocatePort(5000, 5300, 5000).ToString(CultureInfo.InvariantCulture));
+            replacementsDictionary.Add("$httpsport$", portNumberGenerator.AllocatePort(7000, 7300, 7001).ToString(CultureInfo.InvariantCulture));
 
             LastSelectedTemplateKind = window.SelectedTemplateKind;
             var isWpf = window.SelectedTemplateKind == TemplateKind.Wpf;

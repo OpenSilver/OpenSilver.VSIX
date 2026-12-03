@@ -82,6 +82,7 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Shared\WizardKeys.cs" />
     <Compile Include="Wizards\PhotinoProjectTemplateWizard.cs" />
+    <Compile Include="Utils\PortNumberGenerator.cs" />
     <Compile Include="Wizards\TemplateKindWizard.cs" />
   </ItemGroup>
   <ItemGroup>
