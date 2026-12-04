@@ -1,3 +1,6 @@
 C#/**/OpenSilverApplication.*
 F#/**/OpenSilverApplication.*
 VB/**/OpenSilverApplication.*
+!C#/**/OpenSilverApplication.slnx
+!F#/**/OpenSilverApplication.slnx
+!VB/**/OpenSilverApplication.slnx

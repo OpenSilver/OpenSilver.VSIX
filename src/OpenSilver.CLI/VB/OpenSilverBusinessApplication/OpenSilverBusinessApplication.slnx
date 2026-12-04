@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OpenSilverBusinessApplication/OpenSilverBusinessApplication.vbproj" />
+  <Project Path="OpenSilverBusinessApplication.Browser/OpenSilverBusinessApplication.Browser.csproj" />
+  <Project Path="OpenSilverBusinessApplication.Simulator/OpenSilverBusinessApplication.Simulator.csproj" />
+  <Project Path="OpenSilverBusinessApplication.Web/OpenSilverBusinessApplication.Web.vbproj" />
+</Solution>
