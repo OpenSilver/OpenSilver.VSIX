@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>$ext_targetframework$-browser</TargetFramework>
-    <OpenSilverType>7</OpenSilverType>
+    <OpenSilverType>8</OpenSilverType>
     <OpenSilverDialect>$ext_opensilverdialect$</OpenSilverDialect>
     <PublishTrimmed>true</PublishTrimmed>
     <WasmEnableSIMD>false</WasmEnableSIMD>
