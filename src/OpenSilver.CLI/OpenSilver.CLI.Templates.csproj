@@ -12,13 +12,13 @@
 
   <PropertyGroup>
     <PackageType>Template</PackageType>
-    <PackageVersion>3.4.0.0</PackageVersion>
+    <PackageVersion>3.4.1.0</PackageVersion>
     <PackageId>OpenSilver.Templates</PackageId>
     <Title>Opensilver CLI templates</Title>
     <Authors>Userware</Authors>
     <Description>Project Template that creates new OpenSilver projects from the .net CLI.</Description>
     <PackageTags>opensilver;xml,html,xaml,c#,vb,uwp</PackageTags>
-    <PackageCopyright>Copyright (c) 2024 Userware</PackageCopyright>
+    <PackageCopyright>Copyright (c) 2026 Userware</PackageCopyright>
     <PackageIcon>icon.png</PackageIcon>
     <PackageProjectUrl>https://github.com/OpenSilver</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
