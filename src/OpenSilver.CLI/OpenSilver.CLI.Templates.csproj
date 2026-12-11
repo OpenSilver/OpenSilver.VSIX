@@ -12,7 +12,7 @@
 
   <PropertyGroup>
     <PackageType>Template</PackageType>
-    <PackageVersion>3.4.1.0</PackageVersion>
+    <PackageVersion>3.4.1.1</PackageVersion>
     <PackageId>OpenSilver.Templates</PackageId>
     <Title>Opensilver CLI templates</Title>
     <Authors>Userware</Authors>
@@ -25,10 +25,15 @@
     <NoWarn>NU5128</NoWarn>
   </PropertyGroup>
 
+  <PropertyGroup>
+    <!-- IDE caches and build outputs that can appear in the template folders when they are opened or built locally. -->
+    <TemplateContentExcludes>**\.vs\**;**\bin\**;**\obj\**;**\*.user</TemplateContentExcludes>
+  </PropertyGroup>
+
   <ItemGroup>
-    <Content Include="C#\**\*" />
-    <Content Include="VB\**\*" />
-    <Content Include="F#\**\*" />
+    <Content Include="C#\**\*" Exclude="$(TemplateContentExcludes)" />
+    <Content Include="VB\**\*" Exclude="$(TemplateContentExcludes)" />
+    <Content Include="F#\**\*" Exclude="$(TemplateContentExcludes)" />
   </ItemGroup>
 
   <ItemGroup>
