@@ -49,7 +49,19 @@
     { "path": "./OpenSilverBusinessApplication.Simulator/OpenSilverBusinessApplication.Simulator.csproj" },
     { "path": "./OpenSilverBusinessApplication.Web/OpenSilverBusinessApplication.Web.vbproj" }
   ],
+  "forms": {
+    "verbatim": {
+      "identifier": "identity"
+    }
+  },
   "symbols": {
+    "projectName": {
+      "type": "derived",
+      "valueSource": "name",
+      "valueTransform": "verbatim",
+      "replaces": "$ProjectName$",
+      "description": "The project name exactly as it appears in file and folder names. sourceName in content is replaced with its namespace-safe form, which differs from the file names when the name contains characters such as '-'."
+    },
     "skipRestore": {
       "type": "parameter",
       "datatype": "bool",

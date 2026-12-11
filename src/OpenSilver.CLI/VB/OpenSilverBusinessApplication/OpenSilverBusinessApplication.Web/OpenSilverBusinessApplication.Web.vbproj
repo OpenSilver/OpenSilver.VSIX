@@ -130,7 +130,7 @@
     <Compile Include="Services\UserRegistrationService.vb" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="database\OpenSilverBusinessApplication.db" />
+    <Content Include="database\$ProjectName$.db" />
     <None Include="packages.config" />
   </ItemGroup>
   <PropertyGroup>

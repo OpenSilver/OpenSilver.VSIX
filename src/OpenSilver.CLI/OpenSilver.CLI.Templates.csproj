@@ -45,12 +45,25 @@
     <None Include="CommonProjectTemplates\**\*" />
   </ItemGroup>
 
-  <Target Name="CopyCommonBeforePack" BeforeTargets="Pack">
+  <PropertyGroup>
+    <!-- BeforePack runs ahead of GenerateNuspec; BeforeTargets="Pack" would run after the package is already written. -->
+    <BeforePack>$(BeforePack);CopyCommonBeforePack</BeforePack>
+  </PropertyGroup>
+
+  <Target Name="CopyCommonBeforePack">
   <!--
       Calls our TemplateTweaker console app
       so that the shared folders are copied
       into each template before packaging.
     -->
     <Exec Command="dotnet run --project Tools/TemplateTweaker/TemplateTweaker.csproj" />
+
+    <!-- The static Content globs were expanded before the copies existed (e.g. on a clean clone), so expand them again. -->
+    <ItemGroup>
+      <Content Remove="C#\**\*;VB\**\*;F#\**\*" />
+      <Content Include="C#\**\*" Exclude="$(TemplateContentExcludes)" />
+      <Content Include="VB\**\*" Exclude="$(TemplateContentExcludes)" />
+      <Content Include="F#\**\*" Exclude="$(TemplateContentExcludes)" />
+    </ItemGroup>
   </Target>
 </Project>

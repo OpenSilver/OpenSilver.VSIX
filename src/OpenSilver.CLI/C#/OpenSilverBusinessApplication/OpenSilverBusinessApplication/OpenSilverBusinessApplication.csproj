@@ -5,7 +5,7 @@
     <EnableDefaultItems>false</EnableDefaultItems>
     <DefineSilverlight>true</DefineSilverlight>
     <OpenSilverDialect>$OpenSilverDialect$</OpenSilverDialect>
-    <LinkedOpenRiaServerProject>..\OpenSilverBusinessApplication.Web\OpenSilverBusinessApplication.Web.csproj</LinkedOpenRiaServerProject>
+    <LinkedOpenRiaServerProject>..\$ProjectName$.Web\$ProjectName$.Web.csproj</LinkedOpenRiaServerProject>
   </PropertyGroup>
 
   <ItemGroup>

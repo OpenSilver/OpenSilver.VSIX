@@ -88,7 +88,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\OpenSilverApplication\OpenSilverApplication.$LangShortCode$proj" />
+        <ProjectReference Include="..\$ProjectName$\$ProjectName$.$LangShortCode$proj" />
     </ItemGroup>
 
 </Project>

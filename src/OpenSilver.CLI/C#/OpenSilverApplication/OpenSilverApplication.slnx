@@ -1,15 +1,15 @@
 <Solution>
-  <Project Path="OpenSilverApplication.Browser/OpenSilverApplication.Browser.csproj" />
-  <Project Path="OpenSilverApplication/OpenSilverApplication.csproj" />
+  <Project Path="$ProjectName$.Browser/$ProjectName$.Browser.csproj" />
+  <Project Path="$ProjectName$/$ProjectName$.csproj" />
   <!--#if (operatingSystem == 'Windows_NT') -->
-  <Project Path="OpenSilverApplication.Simulator/OpenSilverApplication.Simulator.csproj" />
+  <Project Path="$ProjectName$.Simulator/$ProjectName$.Simulator.csproj" />
   <!--#endif -->
   <!--#if (mauiPlatformsBasic != '' || windowsTarget != '') -->
-  <Project Path="OpenSilverApplication.MauiHybrid/OpenSilverApplication.MauiHybrid.csproj">
+  <Project Path="$ProjectName$.MauiHybrid/$ProjectName$.MauiHybrid.csproj">
     <Deploy Solution="Debug|*" />
   </Project>
   <!--#endif -->
   <!--#if (usePhotino) -->
-  <Project Path="OpenSilverApplication.Photino/OpenSilverApplication.Photino.csproj" />
+  <Project Path="$ProjectName$.Photino/$ProjectName$.Photino.csproj" />
   <!--#endif -->
 </Solution>

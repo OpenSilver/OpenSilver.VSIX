@@ -76,6 +76,10 @@ namespace TemplateTweaker
                 var fileName = Path.GetFileName(file);
                 var destFile = Path.Combine(destDir, fileName);
                 File.Copy(file, destFile, overwrite: true);
+
+                // File.Copy keeps the source timestamp, which can be older than the existing .nupkg;
+                // GenerateNuspec would then consider the package up to date and skip repacking.
+                File.SetLastWriteTimeUtc(destFile, DateTime.UtcNow);
             }
 
             // Copy all subdirectories (recursively)

@@ -2,10 +2,11 @@
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>OpenSilverBusinessApplication</RootNamespace>
     <EnableDefaultItems>false</EnableDefaultItems>
     <DefineSilverlight>true</DefineSilverlight>
     <OpenSilverDialect>$OpenSilverDialect$</OpenSilverDialect>
-    <LinkedOpenRiaServerProject>..\OpenSilverBusinessApplication.Web\OpenSilverBusinessApplication.Web.vbproj</LinkedOpenRiaServerProject>
+    <LinkedOpenRiaServerProject>..\$ProjectName$.Web\$ProjectName$.Web.vbproj</LinkedOpenRiaServerProject>
   </PropertyGroup>
 
   <ItemGroup>

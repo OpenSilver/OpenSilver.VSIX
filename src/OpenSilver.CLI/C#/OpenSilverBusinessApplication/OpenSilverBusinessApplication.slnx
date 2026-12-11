@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="OpenSilverBusinessApplication/OpenSilverBusinessApplication.csproj" />
-  <Project Path="OpenSilverBusinessApplication.Browser/OpenSilverBusinessApplication.Browser.csproj" />
-  <Project Path="OpenSilverBusinessApplication.Simulator/OpenSilverBusinessApplication.Simulator.csproj" />
-  <Project Path="OpenSilverBusinessApplication.Web/OpenSilverBusinessApplication.Web.csproj" />
+  <Project Path="$ProjectName$/$ProjectName$.csproj" />
+  <Project Path="$ProjectName$.Browser/$ProjectName$.Browser.csproj" />
+  <Project Path="$ProjectName$.Simulator/$ProjectName$.Simulator.csproj" />
+  <Project Path="$ProjectName$.Web/$ProjectName$.Web.csproj" />
 </Solution>

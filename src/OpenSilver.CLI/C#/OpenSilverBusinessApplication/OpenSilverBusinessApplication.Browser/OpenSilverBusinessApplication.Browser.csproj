@@ -21,7 +21,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\OpenSilverBusinessApplication\OpenSilverBusinessApplication.csproj" />
+    <ProjectReference Include="..\$ProjectName$\$ProjectName$.csproj" />
   </ItemGroup>
 
 </Project>
